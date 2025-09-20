@@ -1,0 +1,25 @@
+.filter-options {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.filter-options label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.filter-options select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    transition: border-color 0.3s;
+    min-width: 60px;
+    max-width: 120px;
+    box-sizing: border-box;
+}

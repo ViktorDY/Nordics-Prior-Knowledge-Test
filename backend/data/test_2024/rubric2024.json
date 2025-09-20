@@ -1,0 +1,113 @@
+{
+    "datatypes": {
+        "answers": {
+            "Datatypes1": "int",
+            "Datatypes2": "float",
+            "Datatypes3": "str",
+            "Datatypes4": "list"
+        },
+        "score": 1
+    },
+    "operators": {
+        "answers": {
+            "Operators1": 24.0,
+            "Operators2": 13.23,
+            "Operators3": 123123.0,
+            "Operators4": 2.0,
+            "Operators5": "bca"
+        },
+        "score": 1
+    },
+    "variables": {
+        "answers": {
+            "Variables1a": 20.0,
+            "Variables1b": 20.0,
+            "Variables2a": 10.0,
+            "Variables2b": 10.0,
+            "Variables3a": 20.0,
+            "Variables3b": 20.0,
+            "Variables4a": 10.0,
+            "Variables4b": 10.0,
+            "Variables5a": 20.0,
+            "Variables5b": 30.0,
+            "Variables5c": 30.0,
+            "Variables6a": 30.0,
+            "Variables6b": 30.0,
+            "Variables6c": 30.0
+        },
+        "score": 0.2
+    },
+    "booleans": {
+        "answers": {
+            "Booleans1": "True", 
+            "Booleans2": "False",
+            "Booleans3": "True",
+            "Booleans4": "False",
+            "Booleans5": "True",
+            "Booleans6": "False",
+            "Booleans7": "False",  
+            "Booleans8": "False", 
+            "Booleans9": "True",   
+            "Booleans10": "True",  
+            "Booleans11": "True",  
+            "Booleans12": "True",  
+            "Booleans13": "False", 
+            "Booleans14": "False", 
+            "Booleans15": "True",  
+            "Booleans16": "True",  
+            "Booleans17": "True",  
+            "Booleans18": "True",  
+            "Booleans19": "True",  
+            "Booleans20": "False", 
+            "Booleans21": "False", 
+            "Booleans22": "True",  
+            "Booleans23": "True",  
+            "Booleans24": "False"  
+        },
+        "score": 0.2
+    },
+    "conditionals": {
+        "answers": {
+            "Conditionals1": "Ingenting",
+            "Conditionals2": 2,
+            "Conditionals3": 2,
+            "Conditionals4": "1 og 2"            
+        },
+        "score": 1
+    },
+    "loops": {
+        "answers": {
+            "Loops1": 10.0,
+            "Loops2": 10.0,
+            "Loops3": 100,
+            "Loops4": 4.0,
+            "Loops5": 5.0,
+            "Loops6": 9.0,
+            "Loops7": "xbdac"            
+        },
+        "score": 1
+    },
+    "lists": {
+        "answers": {
+            "Lists1": 20.0,
+            "Lists2": 25.0,
+            "Lists3a": "[10, 20, 30]",
+            "Lists3b": "[5, 35, 25]"
+        },
+        "score": 1
+    },
+    "functions": {
+        "answers": {
+            "Functions1": 15.0,
+            "Functions2": 1.0,
+            "Functions3": 1.0,
+            "Functions4": 5.0,
+            "Functions5": 10.0,
+            "Functions6": "abcxyz",
+            "Functions7": "c",
+            "Functions8": 25.0,
+            "Functions9": 90.0
+        },
+        "score": 1
+    }
+}

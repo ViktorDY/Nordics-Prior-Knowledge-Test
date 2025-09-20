@@ -1,0 +1,33 @@
+.info-icon {
+    cursor: pointer;
+    font-size:1.3rem;
+    display: inline-flex;
+    vertical-align: text-top;
+
+    transition: all 0.2s ease-in-out;
+    
+}
+
+.info-icon:hover {
+    transform:scale(1.3);
+  
+}
+
+.results-info .ant-modal-content {
+   
+    
+    background-color: #1b2a41;
+    
+
+}
+.results-info .ant-modal-close {
+    color: rgba(255, 255, 255, 0.83) !important;
+}
+.results-info .ant-modal-title {
+    color:white !important;
+    background-color: #1b2a41;
+}
+
+.results-info p {
+    color:rgba(255, 255, 255, 0.797) !important;
+}

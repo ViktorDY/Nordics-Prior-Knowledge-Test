@@ -1,0 +1,159 @@
+/* Common colors */
+:root {
+    --main-bg-color: #1b2a41;  /* Main background color */
+    --popup-container-bg-color: #2b6777; /* Light background color for popups */
+    --accent-color: #2b6777;   /* Accent color for topic buttons */
+    --hover-color: #3b8f97;    /* Hover color for topic buttons */
+    --active-color: #3b8f97;    /* Hover color for topic buttons */
+    --popup-bg-color: #1148388d; /* Background color for popup button */
+    --popup-hover-color: #0e2d258d; /* Hover color for popup button */
+    --text-color-light: #f4f4f9; /* Light text color */
+    --text-color-dark: #2d3e50; /* Dark text color for content */
+    --title-color: #1b2a41;     /* Color for titles */
+    --box-shadow-color: rgba(0, 0, 0, 0.3); /* Box-shadow color for consistency */
+}
+
+/* Information text section */
+.information-section {
+    width: 100%;
+    background-color: var(--main-bg-color); /* Use main background color */
+    color: var(--text-color-light);           /* Light text color */
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom:200px;
+}
+
+.topic-section p {
+    margin: -35px;
+    margin-left: 5px;
+    width: 500px;
+}
+
+
+/* Title styling */
+.information-section h3 {
+    color: var(--text-color-light); 
+    margin-bottom: 10px;
+}
+
+/* Styling for topic buttons */
+.topics-list {
+    list-style-type: none;
+    padding: 0;
+    user-select:none;
+    width:70%;
+}
+
+.topics-list li {
+    display: inline-block;
+    padding: 15px;
+    background-color: var(--accent-color); /* Accent background color */
+    border-radius: 5px;
+    color: var(--text-color-light); /* Light text color */
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px var(--box-shadow-color); /* Consistent box-shadow color */
+    margin: 5px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.topics-list li.active {
+    background-color: var(--active-color); /* Active background color */
+    transform: scale(1.05);
+    border: 2px solid white; /* Add a white border */
+    box-shadow: 0 0 10px rgb(35, 35, 45); /* Optional: add a subtle glow effect */
+}
+
+/* Hover effect for buttons */
+.topics-list li:hover {
+    background-color: var(--hover-color);
+    transform: scale(1.1) translateY(-3px);
+    box-shadow: 0 6px 10px var(--box-shadow-color); 
+    transition: transform 0.3s ease, background-color 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* Popup container styling */
+.popup-container {
+    box-shadow: 0 2px 10px var(--box-shadow-color); /* Consistent box-shadow color */
+    width: 600px;
+    min-height: 600px;
+    
+    background-color: var(--popup-container-bg-color); /* Light background color for popup */
+    border-radius: 12px;
+    margin-top:50px;
+}
+
+/* Popup content styling */
+.popup-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1em;
+    font-size: 20px;
+    padding: 20px;
+
+    width: 400px;
+    
+    color: var(--text-color-light); /* Dark text color for content */
+}
+
+/* Title inside popup */
+.popup-content h2 {
+    color: var(--text-color-light); /* Use title color */
+}
+
+.popup-content img {
+    border-radius: 10px; /* Rounded corners for images */
+}
+
+/* Popup button styling */
+.popup-container button {
+    background-color: var(--popup-bg-color); /* Background color for button */
+    margin: 20px;
+    width: 100px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px var(--box-shadow-color); /* Consistent box-shadow color */
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.popup-container button:hover {
+    background-color: var(--popup-hover-color); /* Hover color for button */
+}
+
+/* Topic-container layout */
+.topic-container {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.topic-section {
+    max-width: 700px;
+    display:flex;
+    flex-direction: column;
+    gap:3em;
+}
+
+
+.topic-text {
+    color: white; /* White text color for topic text */
+    width:70%;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .popup-container {
+        width: 90%;
+        height: auto; /* Adjust height for small screens */
+    }
+    .topic-container {
+        flex-direction: column; /* Stack topics vertically on small screens */
+        gap: 2em;
+        margin-left: 0; /* Remove left margin */
+    }
+}

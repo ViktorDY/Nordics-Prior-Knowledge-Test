@@ -1,0 +1,271 @@
+:root{
+    --filterformwidth:330px;
+    --filterformstotalwidth:700px; /* 2*filterformwidth + 40px (padding)*/
+    --filterchartwidth:800px;
+}
+
+.filter-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ 
+
+    width: 100%;
+    margin: 0 0 2rem; 
+}
+
+@keyframes formfiltershow {
+    0%{
+        opacity: 0%;
+        width:0%;
+        margin:0;
+        display:none;
+    }
+    1%{
+        display:auto;
+    }
+    100%{
+        opacity: 100%;
+        width:var(--filterformwidth);
+        margin:0 10px;
+    }
+}
+@keyframes formfilterhide {
+    100%{
+        opacity: 0%;
+        margin:0;
+        width:0%;
+        display:none;
+    }
+    99%{
+        display:auto;
+    }
+    0%{
+        opacity: 100%;
+        width:var(--filterformwidth);
+        margin:0 10px;
+    }
+}
+
+
+.formfilter-visibility-wrapper.show{
+ animation: formfiltershow 1s forwards;
+}
+.formfilter-visibility-wrapper.hide{
+    animation: formfilterhide 1s forwards;
+}
+.formfilter-visibility-wrapper{
+    margin:0 10px;
+}
+
+.filter-column{
+    display:flex;
+    justify-content: center;
+    align-items:end;
+    width:var(--filterformstotalwidth);
+}
+
+.filter-form-container {
+    min-width:var(--filterformwidth);
+}   
+
+
+.filter-form {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.filter-chart {
+    
+    flex-grow:1;
+    max-width: var(--filterchartwidth);
+    
+   
+}
+.chart-canvas-wrapper {
+    height: 400px;
+}
+
+
+.shadow-effect {
+   /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Adjust values for shadow effect */
+    border-radius: 10px; /* Optional: add border-radius for rounded corners */
+    
+    
+}
+
+
+.stats-info .ant-table-cell {
+    border:3px solid;
+    border-color:white;
+    color: white;
+    border-radius: 5px;
+    pointer-events: none; 
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.stats-info {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    color: white;
+    border-radius: 5px;
+    height: 100px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.reset-button {
+    color: white;
+    transition: all 0.3s ease;
+    padding: 0.3rem 0.8rem;
+    cursor: pointer;
+    
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.reset-button:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
+
+.background-chart {
+    height:368px;
+    text-align: center;
+}
+.background-chart > canvas{
+    margin:0 auto;
+    height:368px;
+}
+
+
+
+.background-chart.pie > canvas{
+    margin:0 auto;
+    padding:0 16px 32px;
+    height:368px;
+    
+}
+
+.background-tab {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.slide-arrow-btn {
+     /* Adjust button height */
+    font-size: 24px; /* Adjust icon size (if using font icons) */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none; /* Optional: Remove border */
+    /*background-color: #0b08cc8b; /* Optional: Change button background */
+    background: rgba(6, 18, 48, 0.844);
+    border-radius: 5px; /* Optional: Add rounded corners */
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s; /* Optional: Smooth scaling */
+    padding: 0.6rem 1.5rem;
+    
+}
+
+.arrow.right {
+    color: orange !important;
+}
+
+.slide-arrow-btn:hover {
+    /*background-color: #32317f !important; /* Ensure background color stays consistent */
+    transform: scale(1.1); /* Optional: Slightly enlarge on hover */
+}
+
+
+
+.country-form {
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+
+    gap:6em;
+    margin-bottom:0;
+    width:var(--filterchartwidth);
+}
+
+.custom-label {
+    font-size: 30px;
+}
+
+.custom-segmented .ant-form-item-label > label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.custom-segmented .ant-segmented-item-selected {
+    background-color:rgba(6, 18, 48, 0.903);
+    color: white !important;
+}
+  .custom-segmented .ant-segmented-item {
+    font-size: 15px;
+    font-weight: bold;
+    color:rgba(6, 18, 48, 0.4);
+}
+
+.country-form-container {
+    
+    padding: 0 3rem 0;
+    gap:2em;
+    display: flex;
+    margin-left: 7rem;
+    align-items: flex-start;
+    
+    margin-bottom:50px;
+    flex-wrap: wrap;
+}
+.country-form-container h3{
+    /*width:var(--filterformstotalwidth);*/
+    
+    
+}
+.ant-select-selection-placeholder {
+    
+    color: rgba(0, 0, 0, 0.401) !important; /* Choose your color */
+    font-weight: 600;
+
+  }
+
+.ant-select-selector {
+    background: rgba(247, 246, 246, 0.908) !important;
+    
+    border:none !important;
+
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+    
+}
+
+.test-info {
+   
+  
+    display: flex;
+    flex-direction: column;
+    gap:0.5rem;
+    max-width: 40%;
+    word-wrap: break-word;
+    
+}
+
+.test-info p {
+    font-size: 1rem;
+    color:rgba(0, 0, 0, 0.507);
+    font-weight: 500;
+    
+    
+}
+
+.country-year-filter-form{
+    margin-top: 1rem;
+    /*margin:auto auto 0;*/
+}

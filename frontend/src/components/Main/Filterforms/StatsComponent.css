@@ -1,0 +1,109 @@
+
+:root {
+    --Light-red: hsl(0, 100%, 67%);
+    --Orangey-yellow: hsl(39, 100%, 56%);
+    --Green-teal: hsl(166, 100%, 37%);
+    --Cobalt-blue: hsl(234, 85%, 45%);
+    --Light-slate-blue: hsl(46, 73%, 64%);
+    --Light-royal-blue: hsl(48, 43%, 20%);
+
+    --Violet-blue-circle: hsl(48, 43%, 20%);
+    --Persian-blue-circle: hsl(46, 73%, 64%);
+
+    --White: hsl(0, 0%, 100%);
+    --Pale-blue: hsl(221, 100%, 96%);
+    --Light-lavender: rgba(211, 211, 211, 0.827);
+    --Dark-gray-blue: hsl(224, 30%, 27%);
+
+}
+.container {
+    max-width: 800px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.337);
+
+    border-radius: 20px;
+
+    display: flex;
+
+}
+
+.container .result .great {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--White);
+    margin-bottom: 1rem;
+}
+
+
+.header {
+    color:rgba(0, 0, 0, 0.653);
+    font-weight: bold;
+    font-size: 1.3rem;
+    
+}
+
+.num-students {
+    font-weight: bold;
+    color:var(--Light-lavender);
+    font-size: 1.2rem;
+}
+
+
+
+.circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    border-radius: 50%;
+    /*background: linear-gradient(to bottom,var(--Violet-blue-circle),white);*/
+    color:var(--White);
+    width:7.5rem;
+    height: 7.5rem;
+    margin: 1rem 0 1rem;
+    
+}
+
+span.large {
+    font-size: 2rem;
+    font-weight: bold;
+    color:white;
+    margin-top: 40%;
+}
+span.tiny {
+    color:rgba(255, 255, 255, 0.668);
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.container p {
+    text-align: center;
+}
+
+.container section {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    border-radius: 20px;
+    padding: 2rem 3rem 2.5rem;
+}
+
+
+
+.row {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:0.1em;
+}
+
+
+
+
+

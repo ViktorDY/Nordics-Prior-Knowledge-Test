@@ -1,0 +1,26 @@
+.modal-container {
+    width: 30%;
+    z-index: 1000;
+    position: fixed;
+    left:40%;
+    top:40%;
+    transition: opacity 0.3s ease-in-out;
+    background: #0e101c;
+    
+    display: flex;
+    justify-content: center;
+    
+    color: rgba(255, 255, 255, 0.801);
+    border-radius: 10px;
+    padding:1%;
+
+}
+
+.modal-container.show {
+    opacity: 1; 
+}
+
+.modal-container.hide {
+    opacity: 0; 
+  
+}

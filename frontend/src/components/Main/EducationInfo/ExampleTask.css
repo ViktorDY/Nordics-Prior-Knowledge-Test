@@ -1,0 +1,77 @@
+
+
+.ant-modal-content {
+   
+    color:rgba(255, 255, 255, 0.853);
+    font-size: 30px !important;
+    padding:40px;
+  
+    
+    
+    
+}
+
+.task-img {
+    width: 100%;
+}
+
+.task-options {
+    
+    display: flex;
+    justify-content: center;
+    
+}
+.task-btn {
+    background: #1b2a41;
+    cursor: pointer;
+    color:white;
+    font-weight: bold;
+    transition: all 0.1s ease-in-out;
+    border: solid 1px white !important;
+    height: 100%;
+    padding:5px 20px;
+    
+
+}
+
+.task-btn:hover {
+    transform: scale(1.1);
+}
+
+.task-btn.open {
+    background: var(--accent-color);
+}
+
+.task-container {
+    display: flex;
+    flex-direction: column;
+    gap:1.5em;
+    justify-content: center;
+    
+
+}
+.ant-modal {
+    max-width: 600px !important; /* Modal width */
+    
+    
+    
+}
+
+.ant-modal-title {
+    color:#1b2a41 !important;
+    font-size: 1.5rem !important;
+    font-weight: bold !important;
+    margin-bottom: 30px !important;
+}
+
+.language-python {
+    border-radius: 15px;
+    box-shadow:0 4px 10px black;;
+}
+
+.ant-modal-body {
+    
+    font-size: 1.2rem !important; /* Font size for the body content */
+   
+
+}

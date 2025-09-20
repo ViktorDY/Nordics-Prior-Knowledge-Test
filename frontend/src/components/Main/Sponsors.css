@@ -1,0 +1,35 @@
+.static-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0 15px;
+
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.627);
+    margin-bottom: 40px;
+    overflow: auto;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr); 
+    align-items: center;
+   
+    justify-content: center;
+    margin-top: 30px;
+    
+    
+}
+
+.sponsor-image {
+    max-width: 140px;
+    height: auto;
+    object-fit: contain;
+    padding: 0 20px;
+    margin: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.sponsor-image:hover {
+    transform: scale(1.2);
+}

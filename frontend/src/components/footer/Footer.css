@@ -1,0 +1,135 @@
+.reports-and-applications-container {
+    background-color: #1b2a41;
+    color: var(--text-color-light);
+    width: 100%; 
+    padding: 1rem 3rem 3rem;
+    box-sizing: border-box; 
+}
+
+
+.reports-and-applications-content {
+    display:flex;
+    justify-content: space-around;
+    margin-bottom: 50px;
+   
+   
+}
+
+.apply-section {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    
+
+}
+
+
+.reports-and-applications-container h3 {
+    font-size: 1.6rem !important;
+   
+    
+    margin-bottom: 20px !important;
+    color: var(--text-color-light);
+}
+
+.reports-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.reports-list li {
+    font-size: 1.2rem;
+    line-height: 2;
+    margin-bottom: 10px;
+}
+
+.reports-list li a {
+    display:inline-flex;
+    color: white;
+    font-style: italic;
+    font-weight: lighter;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    max-width: 350px;
+
+}
+
+.reports-list li a:hover {
+    color: var(--active-color);
+    text-decoration: underline;
+}
+
+.apply-button {
+    display: inline-block;
+    margin-left: 15px;
+    padding: 15px 30px;
+    background: #d98e00;
+    color: var(--text-color-light);
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    user-select:none;
+}
+
+.apply-button:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+.project-manager-section {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 3px solid var(--hover-color);
+    color: var(--text-color-light);
+}
+
+
+.project-manager-section > h3 {
+    color: #d98e00;
+    font-size: 1.5rem !important;
+    margin-bottom: 20px;
+}
+
+.project-manager-info {
+    display: flex;
+    align-items: center;
+    gap: 20px; 
+    margin-top: 20px;
+}
+
+.project-manager-image {
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%;
+    object-fit: cover; 
+    object-position: top;
+    box-shadow: 0px 4px 10px var(--box-shadow-color);
+}
+
+.project-manager-details {
+    font-size: 1rem;
+    color: var(--text-color-light);
+}
+
+.project-manager-details a {
+    color: var(--text-color-light);
+}
+
+.project-manager-details a:hover {
+    color: var(--hover-color);
+}
+
+.project-manager-details p {
+    color: #ffffff;
+}
+
+.reports-and-applications-content p {
+    width: 500px;
+}

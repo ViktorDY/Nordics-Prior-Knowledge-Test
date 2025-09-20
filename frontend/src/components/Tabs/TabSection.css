@@ -1,0 +1,85 @@
+.container {
+    max-width: 800px; /* Container around filter section */
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    position: relative;
+    background-color:rgba(211, 211, 211, 0.325);
+    /*background-color:rgba(6, 18, 48, 0.844);*/
+    /*background-color: rgba(211, 211, 211, 0.236);*/
+    color: rgba(6, 18, 48, 0.4);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 0.4rem 1rem;
+    margin: 8px;
+    font-size: 1rem;
+    transition: all 0.3s;
+    font-weight: bold;
+    /*box-shadow: 2px  4px 4px rgba(0, 0, 0, 0.318);*/
+}
+
+.tab-button.active {
+    color: white;
+    background-color:rgba(6, 18, 48, 0.844);
+    /*background-color: rgba(31, 57, 122, 0.844);*/
+    
+}
+.tab-button:hover {
+    transform:scale(1.1);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tab-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.tab-button .tooltip-text {
+    visibility: hidden;
+    width: 300px;
+    background-color: white;;
+    color: #003c34;
+    text-align: left;
+    border-radius: 5px;
+    padding: 10px;
+    position: absolute;
+    z-index: 1;
+    top: 70%;
+    left: 120%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    border: 2px solid #ccc;
+    box-shadow: 0 2px 5px black;
+}
+
+.tab-button:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}

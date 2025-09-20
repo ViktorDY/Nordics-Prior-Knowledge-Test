@@ -1,0 +1,18 @@
+/* Chart container */
+.chart-container {
+    display: flex; /* Use flexbox for centering */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    width: 100%;
+    max-width: 500px;
+    height: 400px; /* Ensure this matches your desired height */
+    margin: 0 auto; /* Center the container on the page */
+}
+
+.chart-container canvas {
+    height: 100% !important;
+    width: 100% !important; /* Ensure the canvas fills the container */
+    
+}
+
+

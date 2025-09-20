@@ -1,0 +1,156 @@
+/* Container for hele seksjonen */
+.education-info-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: flex-start;
+    gap: 3em;
+    align-items: center;
+    margin: 0 auto 50px;
+    padding: 20px;
+    position: relative; /* Sørger for at containeren kan plasseres i forhold til andre elementer */
+    margin-top: -170px; /* Flytter containeren opp med negativ margin */
+    z-index: 1; /* Sørger for at containeren vises over innholdet i seksjonen over */
+}
+
+/* Innholdsboksen som holder tittelen, teksten og listene */
+.education-info-content {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    background-color: #0f132b;
+    color: rgb(255, 255, 255);
+    max-width: 1000px;
+    padding: 70px;
+    border-radius: 8px;
+    
+}
+
+.task-list ul li {
+    color: #d98e00;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    max-width: fit-content;
+    text-align: center;
+
+}
+
+.task-list {
+    display: flex;
+    gap: 2em;
+}
+.task-list ul li a{
+    color: #d98e00;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+
+}
+
+.task-list ul  {
+    display: flex;
+    flex-direction: column;
+    
+    list-style:none;
+    padding: 0;
+    text-align: center;
+    
+}
+
+.task-list ul li:hover {
+    transform: scale(1.1) !important;
+}
+
+.task-list ul li {
+    padding:0.6rem;
+    border-radius: 15px;
+    
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.559);
+}
+
+/* Styling for overskriften */
+.education-info-content h3 {
+    margin-bottom: 25px;
+    font-size: 2rem !important;
+}
+
+/* Listeelementene i begge kolonner */
+.education-info-content li {
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+
+
+/* Styling for nested lister i listeelementene (om det finnes) */
+.education-grade-list li ul {
+    list-style-type: none; /* Fjerner punktmerking */
+    padding: 0;
+    margin-left: 20px; /* Indenterer nestede elementer */
+}
+.education-grade-list a{
+    color:white;/* Indenterer nestede elementer */
+}
+
+.education-grade-list li ul li {
+    font-size: 1rem; /* Mindre font for nestede elementer */
+    margin-bottom: 10px; /* Avstand mellom nestede elementer */
+}
+
+/* Ekstra styling for tekstjustering */
+.education-info-text {
+    text-align: left;
+}
+
+/* Styling for eksempeloppgaver */
+.exam-description {
+    margin: auto;
+}
+
+/* Styling for bildecontaineren (hvis det er relevant) */
+.exam-image-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 6em;
+    margin-bottom: 60px;
+}
+
+/* Styling for individuelle bilder */
+.exam-img {
+    height: 300px;
+    width: auto;
+    object-fit: cover;
+}
+
+/* Container for listene i to kolonner */
+.education-grade-list {
+    display: flex; /* Viser kolonnene side ved side */
+    flex-wrap: wrap; /* Tillater innpakning hvis skjermstørrelsen er for liten */
+    gap: 2em; /* Avstand mellom kolonnene */
+    width: 100%; /* Bruker hele bredden av parent container */
+    justify-content: space-between; /* Jevnt fordeler mellomrom */
+}
+
+/* Kolonner for venstre og høyre liste */
+.left-column, .right-column {
+    list-style: none; /* Ingen punkter foran listeelementene */
+    padding: 0;
+    margin: 0;
+    flex: 1; /* Like stor bredde for begge kolonner */
+    min-width: 250px; /* Minimum bredde for hver kolonne */
+}
+
+#education-country-selection {
+    display:flex;
+    justify-content: center;
+    width:100%;
+    gap:1rem;
+    margin-top:0;
+}
